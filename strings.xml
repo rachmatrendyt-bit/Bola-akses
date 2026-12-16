@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Bola Asisten</string>
+    <string name="accessibility_service_label">Bola Asisten — Akses Cepat</string>
+    <string name="accessibility_service_desc">Digunakan oleh Bola Asisten untuk menjalankan tombol Beranda, Kembali, Notifikasi, Pusat Kontrol, Kunci Layar, dan Tangkapan Layar.</string>
+</resources>
